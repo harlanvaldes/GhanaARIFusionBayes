@@ -1,0 +1,45 @@
+# --- 1. Secrets & API Keys (CRITICAL) ---
+.env
+.env.*
+
+# --- 2. Restricted DHS Data & Derived Microdata (CRITICAL — DHS Terms of Use) ---
+*.dta
+*.DTA
+data/processed/real_ghana_stage2_inputs.npz
+data/processed/real_dhs_cluster_exposures.csv
+
+# --- 3. Large Raw & Processed Binary Artifacts (Avoid GitHub 50–100 MB Limits) ---
+data/raw/*
+!data/raw/.gitkeep
+*.nc
+*.tif
+*.tiff
+*.zip
+*.ZIP
+
+# --- 4. Python, Jupyter & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- 5. LaTeX Build Artifacts (If Keeping Report .tex in Repo) ---
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# --- 6. OS & IDE ---
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,4 @@
+Model,Brier_Score,Log_Loss,District_r,Dist_95_Cov_Pct,Mean_95_Width_Pct
+Non-Spatial,0.02118,0.10443,0.164,96.2,9.24
+BYM2_Naive_b0,0.0212,0.10511,0.141,95.0,8.3
+BYM2_Cond_ICAR,0.0212,0.10471,0.083,99.2,13.95
